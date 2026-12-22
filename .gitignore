@@ -1,0 +1,10 @@
+# Generated plots (rerun the script to recreate)
+*.png
+
+# Python caches
+__pycache__/
+*.py[cod]
+
+# OS / editor junk
+.DS_Store
+.vscode/
